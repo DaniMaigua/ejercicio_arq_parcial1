@@ -1,0 +1,3 @@
+DaniMai+    3764  0.0  0.1  11024  4932 pts/0    Ss+  01:02   0:00 bash
+DaniMai+    4188  0.0  0.1  11024  4972 pts/1    Ss   01:11   0:00 bash
+DaniMai+    6379  0.0  0.0   9144  2196 pts/1    S+   02:25   0:00 grep --color=auto bash
